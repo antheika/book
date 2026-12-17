@@ -1,0 +1,300 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Nunito', sans-serif;
+    background-color: #fff8ed;
+    color: #62564e;
+    line-height: 1.8;
+}
+
+/* Шапка сайта */
+
+header {
+    background: linear-gradient(
+        135deg,
+        #f4c9b5,
+        #f6dfc5,
+        #e8d9bd
+    );
+    color: #72564c;
+    text-align: center;
+    padding: 45px 15px;
+}
+
+header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    margin: 0;
+    font-weight: 700;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* Навигация */
+
+nav {
+    margin-top: 25px;
+}
+
+nav a {
+    color: #72564c;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c27e76;
+}
+
+/* Приветствие */
+
+.welcome {
+    background: #fffdf7;
+    text-align: center;
+    padding: 40px;
+    margin: 35px auto;
+    width: 85%;
+    border-radius: 22px;
+    box-shadow: 0 5px 20px #eadccf;
+}
+
+.welcome h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    color: #bd8177;
+}
+
+/* Заголовки */
+
+.section-title {
+    text-align: center;
+    color: #bd8177;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    margin: 45px 0;
+}
+
+/* Карточки книг */
+
+.books-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 20px;
+}
+
+.book-card {
+    background: #fffdf8;
+    width: 440px;
+    padding: 28px;
+    border-radius: 22px;
+    box-shadow: 0 5px 20px #ead9cd;
+    transition: 0.3s;
+    border: 1px solid #f1dfd1;
+}
+
+.book-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px #dfc6b7;
+}
+
+/* Обкладинки */
+
+.cover {
+    text-align: center;
+}
+
+.cover img {
+    width: 220px;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px #d9c2b4;
+}
+
+/* Текст книг */
+
+.book-card h2 {
+    color: #b87870;
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    line-height: 1.3;
+}
+
+.book-card h3 {
+    color: #b88766;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    border-bottom: 1px solid #f0d9c9;
+    padding-bottom: 5px;
+}
+
+.book-card p {
+    font-size: 15px;
+}
+
+.book-card ul {
+    padding-left: 25px;
+}
+
+.book-card li {
+    margin-bottom: 7px;
+}
+
+/* Кнопки */
+
+button {
+    display: block;
+    margin: 25px auto 0;
+    background: linear-gradient(135deg, #e9b8a8, #dba69b);
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #c7867d;
+    transform: scale(1.05);
+}
+
+/* Інформаційні блоки */
+
+.authors,
+.genres,
+.about {
+    background: #fffdf8;
+    margin: 35px auto;
+    padding: 35px;
+    width: 85%;
+    border-radius: 22px;
+    box-shadow: 0 5px 18px #eadccf;
+}
+
+.authors h2,
+.genres h2,
+.about h2,
+.table-section h2 {
+    color: #bd8177;
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+}
+
+/* Таблиця */
+
+.table-section {
+    margin: 45px auto;
+    width: 85%;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fffdf8;
+    box-shadow: 0 5px 18px #eadccf;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th {
+    background: #e8b8a7;
+    color: white;
+    font-size: 16px;
+}
+
+td, th {
+    border: 1px solid #f0dfd2;
+    padding: 14px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #fff0e5;
+}
+
+tr:hover {
+    background-color: #fce5d8;
+}
+
+.note {
+    font-size: 13px;
+    color: #927e70;
+    margin-top: 15px;
+}
+
+/* Жанри */
+
+.genres li {
+    margin: 10px 0;
+    list-style-type: "✿ ";
+}
+
+/* Підвал */
+
+footer {
+    background: linear-gradient(
+        135deg,
+        #e8b8a7,
+        #e9c9aa
+    );
+    color: #72564c;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    font-weight: 700;
+}
+
+/* Адаптація для телефона */
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 34px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .book-card {
+        width: 100%;
+    }
+
+    .welcome,
+    .authors,
+    .genres,
+    .about,
+    .table-section {
+        width: 94%;
+        padding: 20px;
+    }
+
+    table {
+        font-size: 11px;
+    }
+
+    td, th {
+        padding: 7px;
+    }
+}
